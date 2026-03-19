@@ -19,3 +19,18 @@ end
 resultado = generar_reporte(nombre_completo, saldo_numero)
 println(resultado)
 
+# =========================
+# Ejercicio 1 - Parte 2
+# =========================
+
+# Vector con datos (null = nothing en Julia)
+ventas = [100.0, 250.5, nothing, 50.0, nothing]
+
+# Limpiar valores nulos
+ventas_limpias = filter(x -> x !== nothing, ventas)
+
+# Aplicar IVA con broadcasting
+ventas_con_iva = ventas_limpias .* 1.16
+
+# Mostrar resultado
+println(ventas_con_iva)
